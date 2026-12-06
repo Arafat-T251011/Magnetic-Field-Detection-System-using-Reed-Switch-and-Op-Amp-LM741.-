@@ -56,9 +56,17 @@
 
 ---
 
-## Simulation & Result Analysis
+## Proteus Simulation and Node Voltage
 
 The node voltages measured using **Proteus Simulation**:
+
+### Simulation Figures
+
+#### Figure 1: Node & other important voltages (Reed Switch Open, No Magnet)
+![Proteus Simulation - Reed Switch Open](proteus_simulation_open.png)
+
+#### Figure 2: Node & other important voltages (Reed Switch Closed, Magnet Near)
+![Proteus Simulation - Reed Switch Closed](proteus_simulation_closed.png)
 
 ### Case 1: When the Reed Switch is Open (No Magnet)
 * **Supply Voltage:** $+9.00\text{ V}$
