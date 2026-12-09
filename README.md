@@ -16,13 +16,6 @@
   Adjunct Lecturer, Department of ETE, IIUC
 * **Teacher Assistant:** Ali Kaisar
 
-### Submitted By:
-* **Name:** Nesar Ahammad Arafat
-* **ID No:** T251011
-* **Semester:** 4th
-* **Section:** A
-* **Department:** ETE
-
 ---
 
 ## Project Video (YouTube)
@@ -60,38 +53,6 @@ The 220 Ω resistor limits the LED current to about 24.5 mA, which is within the
 
 ---
 
-## Hardware Implementation
-
-### Description:
-* First, power is supplied to the breadboard using a **9V battery**.
-* The **LM741 Op-Amp IC** is placed on the breadboard, and proper connections are made to its pins (such as Pin 7 to +Vcc and Pin 4 to Ground / -Vcc).
-* The **reed switch** and **resistors** form an input/voltage divider circuit connected to the input of the op-amp.
-* The output pin of the op-amp (**Pin 6**) is connected to an **LED** and a **buzzer** through a current-limiting resistor (220 Ω).
-
-### Hardware Photographs & Demonstration:
-
-#### 1. Output State (When Reed Switch is Closed & LED is ON)
-![Output State - LED ON](https://github.com/Arafat-T251011/Magnetic-Field-Detection-System-using-Reed-Switch-and-Op-Amp-LM741.-/blob/main/IMG_20261112_210630.jpg?raw=true)
-* [View Image 1 Link](https://github.com/Arafat-T251011/Magnetic-Field-Detection-System-using-Reed-Switch-and-Op-Amp-LM741.-/blob/main/IMG_20261112_210630.jpg)
-
-#### 2. Hardware Diagram of the Project
-![Hardware Diagram](https://github.com/Arafat-T251011/Magnetic-Field-Detection-System-using-Reed-Switch-and-Op-Amp-LM741.-/blob/main/IMG_20261112_210842.jpg?raw=true)
-* [View Image 2 Link](https://github.com/Arafat-T251011/Magnetic-Field-Detection-System-using-Reed-Switch-and-Op-Amp-LM741.-/blob/main/IMG_20261112_210842.jpg)
-
-#### 3. Project Working Video
-* [Click here to watch the Project Video (GitHub)](https://github.com/Arafat-T251011/Magnetic-Field-Detection-System-using-Reed-Switch-and-Op-Amp-LM741.-/blob/main/VID_20261104_181651.mp4)
-* [Watch on YouTube](https://youtu.be/3FXlMVWGbrg?si=Uf-x08LQdkXDPtkN)
-
----
-
-## Experimental Results
-
-### Description:
-* **Condition 1 (When the magnet is far away):** When no magnet is brought near the reed switch, the switch remains **OPEN**. Consequently, the op-amp output is low, the LED stays off, and the buzzer does not sound.
-* **Condition 2 (When the magnet is brought close):** When a magnet is brought close to the reed switch, the magnetic field causes the switch contacts to **CLOSE**. The input voltage to the op-amp changes, making the output high. As a result, the LED turns **ON** and the buzzer starts beeping.
-
----
-
 ## Proteus Simulation and Node Voltage
 
 The node voltages were measured using **Proteus 8 Simulation**.
@@ -126,6 +87,38 @@ The node voltages were measured using **Proteus 8 Simulation**.
 
 ---
 
+## Hardware Implementation
+
+### Description:
+* First, power is supplied to the breadboard using a **9V battery**.
+* The **LM741 Op-Amp IC** is placed on the breadboard, and proper connections are made to its pins (such as Pin 7 to +Vcc and Pin 4 to Ground / -Vcc).
+* The **reed switch** and **resistors** form an input/voltage divider circuit connected to the input of the op-amp.
+* The output pin of the op-amp (**Pin 6**) is connected to an **LED** and a **buzzer** through a current-limiting resistor (220 Ω).
+
+### Hardware Photographs & Demonstration:
+
+#### 1. Output State (When Reed Switch is Closed & LED is ON)
+![Output State - LED ON](https://github.com/Arafat-T251011/Magnetic-Field-Detection-System-using-Reed-Switch-and-Op-Amp-LM741.-/blob/main/IMG_20261112_210630.jpg?raw=true)
+* [View Image 1 Link](https://github.com/Arafat-T251011/Magnetic-Field-Detection-System-using-Reed-Switch-and-Op-Amp-LM741.-/blob/main/IMG_20261112_210630.jpg)
+
+#### 2. Hardware Diagram of the Project
+![Hardware Diagram](https://github.com/Arafat-T251011/Magnetic-Field-Detection-System-using-Reed-Switch-and-Op-Amp-LM741.-/blob/main/IMG_20261112_210842.jpg?raw=true)
+* [View Image 2 Link](https://github.com/Arafat-T251011/Magnetic-Field-Detection-System-using-Reed-Switch-and-Op-Amp-LM741.-/blob/main/IMG_20261112_210842.jpg)
+
+#### 3. Project Working Video
+* [Click here to watch the Project Video (GitHub)](https://github.com/Arafat-T251011/Magnetic-Field-Detection-System-using-Reed-Switch-and-Op-Amp-LM741.-/blob/main/VID_20261104_181651.mp4)
+* [Watch on YouTube](https://youtu.be/3FXlMVWGbrg?si=Uf-x08LQdkXDPtkN)
+
+---
+
+## Experimental Results
+
+### Description:
+* **Condition 1 (When the magnet is far away):** When no magnet is brought near the reed switch, the switch remains **OPEN**. Consequently, the op-amp output is low, the LED stays off, and the buzzer does not sound.
+* **Condition 2 (When the magnet is brought close):** When a magnet is brought close to the reed switch, the magnetic field causes the switch contacts to **CLOSE**. The input voltage to the op-amp changes, making the output high. As a result, the LED turns **ON** and the buzzer starts beeping.
+
+---
+
 ## Project Limitations
 * **Short Range:** The magnet must be brought very close to the reed switch to trigger it, because it does not work from a distance.
 * **Battery Dependency:** It relies on a 9V battery, so if the battery drains, the circuit stops working.
@@ -153,3 +146,12 @@ The node voltages were measured using **Proteus 8 Simulation**.
 
 ## Conclusion
 A functional Magnetic Field Detector was successfully built using purely analog components (**LM741 Op-Amp**) without any microcontroller. It reliably detects the presence of a magnetic field and triggers an LED and buzzer indicator. This project provided a practical understanding of op-amp comparator modes and sensor interfacing.
+
+---
+
+### Submitted By:
+* **Name:** Nesar Ahammad Arafat
+* **ID No:** T251011
+* **Semester:** 4th
+* **Section:** A
+* **Department:** ETE
