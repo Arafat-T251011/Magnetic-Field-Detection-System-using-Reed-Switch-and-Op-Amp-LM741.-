@@ -25,13 +25,43 @@
 
 ---
 
+## Project Video (YouTube)
+* [Click here to watch the project on YouTube](https://youtu.be/3FXlMVWGbrg?si=Uf-x08LQdkXDPtkN)
+
+---
+
+## Theory
+
+The LM741 op-amp is used here in **comparator mode** (open-loop, no feedback). It compares the voltage at the non-inverting input (Pin 3) with the voltage at the inverting input (Pin 2). The output saturates to the positive or negative supply rail depending on which input is higher.
+
+### 1. Comparator Operation
+![Comparator Equation](equations/eq1_comparator.png)
+
+### 2. Reference Voltage (Pin 3)
+The reference voltage is set by a voltage divider of two 10 kΩ resistors across the 9 V supply:
+
+![Reference Voltage Equation](equations/eq2_vref.png)
+
+### 3. Reed Switch Open (No Magnet)
+![Reed Switch Open Equation](equations/eq3_open.png)
+
+### 4. Reed Switch Closed (Magnet Near)
+![Reed Switch Closed Equation](equations/eq4_closed.png)
+
+### 5. LED Current
+The LED current is limited by the 220 Ω series resistor:
+
+![LED Current Equation](equations/eq5_led.png)
+
+---
+
 ## Hardware Implementation
 
 ### Description:
 * First, power is supplied to the breadboard using a **9V battery**.
-* The **LM741 Op-Amp IC** is placed on the breadboard, and proper connections are made to its pins (such as Pin 7 to $+V_{cc}$ and Pin 4 to Ground $-V_{cc}$).
+* The **LM741 Op-Amp IC** is placed on the breadboard, and proper connections are made to its pins (such as Pin 7 to +Vcc and Pin 4 to Ground / -Vcc).
 * The **reed switch** and **resistors** form an input/voltage divider circuit connected to the input of the op-amp.
-* The output pin of the op-amp (**Pin 6**) is connected to an **LED** and a **buzzer** through a current-limiting resistor ($220\Omega$).
+* The output pin of the op-amp (**Pin 6**) is connected to an **LED** and a **buzzer** through a current-limiting resistor (220 Ω).
 
 ### Hardware Photographs & Demonstration:
 
@@ -44,7 +74,8 @@
 * [View Image 2 Link](https://github.com/Arafat-T251011/Magnetic-Field-Detection-System-using-Reed-Switch-and-Op-Amp-LM741.-/blob/main/IMG_20261112_210842.jpg)
 
 #### 3. Project Working Video
-* [Click here to watch the Project Video](https://github.com/Arafat-T251011/Magnetic-Field-Detection-System-using-Reed-Switch-and-Op-Amp-LM741.-/blob/main/VID_20261104_181651.mp4)
+* [Click here to watch the Project Video (GitHub)](https://github.com/Arafat-T251011/Magnetic-Field-Detection-System-using-Reed-Switch-and-Op-Amp-LM741.-/blob/main/VID_20261104_181651.mp4)
+* [Watch on YouTube](https://youtu.be/3FXlMVWGbrg?si=Uf-x08LQdkXDPtkN)
 
 ---
 
@@ -58,7 +89,9 @@
 
 ## Proteus Simulation and Node Voltage
 
-The node voltages measured using **Proteus Simulation**:
+The node voltages were measured using **Proteus 8 Simulation**.
+
+* **Proteus Simulation File:** [PASTE YOUR PROTEUS LINK HERE](PASTE_PROTEUS_LINK_HERE)
 
 ### Simulation Figures
 
@@ -71,20 +104,20 @@ The node voltages measured using **Proteus Simulation**:
 * [View Figure 2 Link](https://github.com/Arafat-T251011/Magnetic-Field-Detection-System-using-Reed-Switch-and-Op-Amp-LM741.-/blob/main/Node%20Voltage%20when%20reed%20switch%20is%20closed.png)
 
 ### Case 1: When the Reed Switch is Open (No Magnet)
-* **Supply Voltage:** $+9.00\text{ V}$
-* **Reference Voltage (Pin 3):** $+4.45\text{ V}$
-* **Input Signal Voltage (Pin 2):** $0.00\text{ V}$
-* **Pin 4 Voltage ($-V_{cc}$):** $-9.00\text{ V}$
-* **Pin 7 Voltage ($+V_{cc}$):** $+9.00\text{ V}$
-* **Pin 6 Output Voltage:** $+8.03\text{ V}$
+* **Supply Voltage:** +9.00 V
+* **Reference Voltage (Pin 3):** +4.45 V
+* **Input Signal Voltage (Pin 2):** 0.00 V
+* **Pin 4 Voltage (-Vcc):** -9.00 V
+* **Pin 7 Voltage (+Vcc):** +9.00 V
+* **Pin 6 Output Voltage:** +8.03 V
 
 ### Case 2: When the Reed Switch is Close (Magnet Near)
-* **Supply Voltage:** $+8.99\text{ V}$
-* **Reference Voltage (Pin 3):** $+4.54\text{ V}$
-* **Input Signal Voltage (Pin 2):** $+8.99\text{ V}$
-* **Pin 4 Voltage ($-V_{cc}$):** $-9.00\text{ V}$
-* **Pin 7 Voltage ($+V_{cc}$):** $+9.00\text{ V}$
-* **Pin 6 Output Voltage:** $-8.03\text{ V}$
+* **Supply Voltage:** +8.99 V
+* **Reference Voltage (Pin 3):** +4.54 V
+* **Input Signal Voltage (Pin 2):** +8.99 V
+* **Pin 4 Voltage (-Vcc):** -9.00 V
+* **Pin 7 Voltage (+Vcc):** +9.00 V
+* **Pin 6 Output Voltage:** -8.03 V
 
 ---
 
@@ -101,8 +134,8 @@ The node voltages measured using **Proteus Simulation**:
 | 1 | OP-AMP IC | LM741 DIP-8 | 1 | 30 |
 | 2 | Magnetic Sensor | Reed Switch | 1 | 20 |
 | 3 | Light Emitting Diode | 5mm Green LED | 1 | 5 |
-| 4 | Carbon Film Resistor | $220\Omega$ | 1 | 2 |
-| 5 | Carbon Film Resistors | $10\text{k}\Omega$ | 3 | 3 |
+| 4 | Carbon Film Resistor | 220 Ω | 1 | 2 |
+| 5 | Carbon Film Resistors | 10 kΩ | 3 | 3 |
 | 6 | Power Source | 9V Battery | 1 | 75 |
 | 7 | Battery Connector | Battery Snap Clip | 1 | 15 |
 | 8 | Breadboard | Solderless | 1 | 150 |
