@@ -37,22 +37,26 @@ The LM741 op-amp is used here in **open-loop comparator mode** (no feedback). Th
 ### Equation 1: Reference Voltage (V<sub>ref</sub>) at Pin 3
 A voltage divider made of R1 = R2 = 10 kΩ sets a constant threshold of 4.50 V at the non-inverting input.
 
-![Theoretical Equation 1 - Reference Voltage](equations/eq1_reference_voltage.jpg)
+![Theoretical Equation 1 - Reference Voltage](https://github.com/Arafat-T251011/Magnetic-Field-Detection-System-using-Reed-Switch-and-Op-Amp-LM741.-/blob/main/Theoretical%20Equation%20Referance%20voltage.jpeg?raw=true)
+* [View Equation 1 Image Link](https://github.com/Arafat-T251011/Magnetic-Field-Detection-System-using-Reed-Switch-and-Op-Amp-LM741.-/blob/main/Theoretical%20Equation%20Referance%20voltage.jpeg)
 
 ### Equation 2: Input Voltage (V<sub>in</sub>) at Pin 2
 The reed switch and pull-down resistor R3 = 10 kΩ decide the voltage at the inverting input: 0 V when the switch is open (no magnet) and 9 V when it is closed (magnet near).
 
-![Theoretical Equation 2 - Input Voltage](equations/eq2_input_voltage.jpg)
+![Theoretical Equation 2 - Input Voltage](https://github.com/Arafat-T251011/Magnetic-Field-Detection-System-using-Reed-Switch-and-Op-Amp-LM741.-/blob/main/Theoretical%20Equation%20input%20Voltage.jpeg?raw=true)
+* [View Equation 2 Image Link](https://github.com/Arafat-T251011/Magnetic-Field-Detection-System-using-Reed-Switch-and-Op-Amp-LM741.-/blob/main/Theoretical%20Equation%20input%20Voltage.jpeg)
 
 ### Equation 3: Op-Amp Comparator Output (V<sub>out</sub>) at Pin 6
 Because the open-loop gain is very large, the output saturates to +V<sub>sat</sub> when V<sub>in</sub> < V<sub>ref</sub> and to -V<sub>sat</sub> when V<sub>in</sub> > V<sub>ref</sub>.
 
-![Theoretical Equation 3 - Comparator Output](equations/eq3_comparator_output.jpg)
+![Theoretical Equation 3 - Comparator Output](https://github.com/Arafat-T251011/Magnetic-Field-Detection-System-using-Reed-Switch-and-Op-Amp-LM741.-/blob/main/Theoretical%20Equation%20Op-AMP%20Comparator%20OUTPUT.jpeg?raw=true)
+* [View Equation 3 Image Link](https://github.com/Arafat-T251011/Magnetic-Field-Detection-System-using-Reed-Switch-and-Op-Amp-LM741.-/blob/main/Theoretical%20Equation%20Op-AMP%20Comparator%20OUTPUT.jpeg)
 
 ### Equation 4: LED Current (I<sub>LED</sub>)
 The 220 Ω resistor limits the LED current to about 24.5 mA, which is within the safe limit of a 5 mm LED.
 
-![Theoretical Equation 4 - LED Current](equations/eq4_led_current.jpg)
+![Theoretical Equation 4 - LED Current](https://github.com/Arafat-T251011/Magnetic-Field-Detection-System-using-Reed-Switch-and-Op-Amp-LM741.-/blob/main/Theoretical%20Equation%20LED%20Current%20Calculation%20.jpeg?raw=true)
+* [View Equation 4 Image Link](https://github.com/Arafat-T251011/Magnetic-Field-Detection-System-using-Reed-Switch-and-Op-Amp-LM741.-/blob/main/Theoretical%20Equation%20LED%20Current%20Calculation%20.jpeg)
 
 ---
 
