@@ -32,26 +32,27 @@
 
 ## Theory
 
-The LM741 op-amp is used here in **comparator mode** (open-loop, no feedback). It compares the voltage at the non-inverting input (Pin 3) with the voltage at the inverting input (Pin 2). The output saturates to the positive or negative supply rail depending on which input is higher.
+The LM741 op-amp is used here in **open-loop comparator mode** (no feedback). The reference voltage at the non-inverting input (Pin 3) is compared with the signal voltage at the inverting input (Pin 2), which is controlled by the reed switch. The output (Pin 6) saturates to the positive or negative rail depending on which input is higher. The four theoretical equations of the circuit are given below.
 
-### 1. Comparator Operation
-![Comparator Equation](equations/eq1_comparator.png)
+### Equation 1: Reference Voltage (V<sub>ref</sub>) at Pin 3
+A voltage divider made of R1 = R2 = 10 kΩ sets a constant threshold of 4.50 V at the non-inverting input.
 
-### 2. Reference Voltage (Pin 3)
-The reference voltage is set by a voltage divider of two 10 kΩ resistors across the 9 V supply:
+![Theoretical Equation 1 - Reference Voltage](equations/eq1_reference_voltage.jpg)
 
-![Reference Voltage Equation](equations/eq2_vref.png)
+### Equation 2: Input Voltage (V<sub>in</sub>) at Pin 2
+The reed switch and pull-down resistor R3 = 10 kΩ decide the voltage at the inverting input: 0 V when the switch is open (no magnet) and 9 V when it is closed (magnet near).
 
-### 3. Reed Switch Open (No Magnet)
-![Reed Switch Open Equation](equations/eq3_open.png)
+![Theoretical Equation 2 - Input Voltage](equations/eq2_input_voltage.jpg)
 
-### 4. Reed Switch Closed (Magnet Near)
-![Reed Switch Closed Equation](equations/eq4_closed.png)
+### Equation 3: Op-Amp Comparator Output (V<sub>out</sub>) at Pin 6
+Because the open-loop gain is very large, the output saturates to +V<sub>sat</sub> when V<sub>in</sub> < V<sub>ref</sub> and to -V<sub>sat</sub> when V<sub>in</sub> > V<sub>ref</sub>.
 
-### 5. LED Current
-The LED current is limited by the 220 Ω series resistor:
+![Theoretical Equation 3 - Comparator Output](equations/eq3_comparator_output.jpg)
 
-![LED Current Equation](equations/eq5_led.png)
+### Equation 4: LED Current (I<sub>LED</sub>)
+The 220 Ω resistor limits the LED current to about 24.5 mA, which is within the safe limit of a 5 mm LED.
+
+![Theoretical Equation 4 - LED Current](equations/eq4_led_current.jpg)
 
 ---
 
@@ -91,7 +92,7 @@ The LED current is limited by the 220 Ω series resistor:
 
 The node voltages were measured using **Proteus 8 Simulation**.
 
-* **Proteus Simulation File:** [PASTE YOUR PROTEUS LINK HERE](PASTE_PROTEUS_LINK_HERE)
+* **Proteus Simulation File:** [Analog Project Proposal Simulation (Node V).pdsprj](https://github.com/Arafat-T251011/Magnetic-Field-Detection-System-using-Reed-Switch-and-Op-Amp-LM741.-/blob/main/Analog%20Project%20Proposal%20Simulation%20%28Node%20V%29.pdsprj)
 
 ### Simulation Figures
 
